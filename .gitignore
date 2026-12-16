@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+pdf_raw/
+pdf_processed/
+page_cache/
+backgrounds/
+*.db
+*.pdf
+*.docx
+*.doc
+*.log
+.env
+.DS_Store
